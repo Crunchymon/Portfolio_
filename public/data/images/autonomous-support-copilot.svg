@@ -1,0 +1,12 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#27272A"/>
+      <stop offset="1" stop-color="#18181B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g1)"/>
+  <rect x="64" y="64" width="1072" height="547" rx="24" fill="#09090B" stroke="#3F3F46"/>
+  <text x="96" y="170" fill="#E4E4E7" font-size="56" font-family="Inter, Arial, sans-serif" font-weight="700">Autonomous Support Copilot</text>
+  <text x="96" y="230" fill="#A1A1AA" font-size="28" font-family="Inter, Arial, sans-serif">Replace with your final project image in /public/data/images</text>
+</svg>

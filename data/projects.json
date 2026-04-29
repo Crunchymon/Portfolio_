@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Amazon Electronics Sales & Review Dashboard",
+    "description": "This project analyzes Amazon Electronics product data to identify key drivers of product demand, customer engagement, pricing strategy, and platform visibility.",
+    "tags": ["data-viz"],
+    "image": "/data/images/AmazonDashboard.jpeg",
+    "url": "https://github.com/Crunchymon/DVA_CapStone_Amazon_Electronics_Sales"
+  },
+  {
+    "title": "Titanic Dataset Visual Analysis",
+    "description": "A google colab notebook that visulises the different features of the titanic dataset and the impact of each feature on the survival of the passengers.",
+    "tags": ["data-viz" , "genai"],
+    "image": "/data/images/TitanicDataSet.png",
+    "url": "https://colab.research.google.com/drive/1XxwnYzHn-MwrbhYV8nGkb5z5rVCBOSj1"
+  }
+]

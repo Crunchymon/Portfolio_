@@ -1,0 +1,12 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#083344"/>
+      <stop offset="1" stop-color="#0A0A0A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g2)"/>
+  <rect x="64" y="64" width="1072" height="547" rx="24" fill="#09090B" stroke="#155E75"/>
+  <text x="96" y="170" fill="#E0F2FE" font-size="56" font-family="Inter, Arial, sans-serif" font-weight="700">Revenue Forecast Studio</text>
+  <text x="96" y="230" fill="#A5F3FC" font-size="28" font-family="Inter, Arial, sans-serif">Replace with your final project image in /public/data/images</text>
+</svg>
