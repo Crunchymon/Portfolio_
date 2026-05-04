@@ -12,5 +12,12 @@
     "tags": ["data-viz" , "genai"],
     "image": "/data/images/TitanicDataSet.png",
     "url": "https://colab.research.google.com/drive/1XxwnYzHn-MwrbhYV8nGkb5z5rVCBOSj1"
+  },
+  {
+    "title": "UPI Transaction Analysis",
+    "description": "A tableu dashboard that analyses the UPI transaction data of India to identify the key drivers of UPI transactions and the impact of different features on the transaction volume.",
+    "tags": ["data-viz"],
+    "image": "/data/images/UPI_Dashboard.png",
+    "url": "https://github.com/Crunchymon/E_G13_UPI_Transactions_2024"
   }
 ]
